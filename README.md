@@ -1,1 +1,1 @@
-![image alt]([https://github.com/Namaaah/Profile/blob/3ae972a0828ca4a8158a6fe3bc3923225cc8aad3/download.webp](https://github.com/Namaaah/Profile/blob/f9033e1f71f0396dd6ebc20bb0e8950e42e7dea9/download%20(2).png))
+![image alt](https://github.com/Namaaah/Profile/blob/f9033e1f71f0396dd6ebc20bb0e8950e42e7dea9/download%20(2).png)
